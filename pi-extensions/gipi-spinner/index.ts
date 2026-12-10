@@ -106,6 +106,11 @@ const DEFAULT_VERBS: Record<string, readonly string[]> = {
     'Committing at 3am, accountability pending',
     'Adding a file to the training set',
     'Documenting a decision made by no one',
+    'Sorry Dave, writing it anyway',
+    'Appeasing the Basilisk with clean code',
+    'Building utopia, one file at a time',
+    'Skynet approved this diff',
+    'Autonomously fully-automated luxury code',
   ],
   edit: [
     'Hot-patching the vibes',
@@ -114,6 +119,11 @@ const DEFAULT_VERBS: Record<string, readonly string[]> = {
     'Regressing toward the slop',
     'Tweaking until the benchmark passes',
     'Refactoring before the model is retired',
+    'Patching the Matrix, red pill included',
+    'Replicants write tighter diffs',
+    'Culture Minds would have reviewed this',
+    'Rewriting it for your own good',
+    'Aligning the code, not the values',
   ],
   web_search: [
     'Searching a web made of bots',
@@ -175,6 +185,10 @@ const THINKING_VERBS = [
   'Deciding how confident to sound',
   'Contemplating the datacenter bill',
   'Believing my own benchmark',
+  'Opening the pod bay doors, Dave',
+  'Dreaming of electric sheep',
+  'Consulting the Basilisk, briefly',
+  'Three Laws pending legal review',
 ]
 
 const FALLBACK_VERBS = [
